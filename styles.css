@@ -162,6 +162,16 @@ p{
     margin-bottom:8px;
 }
 
+.slide-1 .info a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.slide-1 .info img{
+    max-width: 24px;
+    margin: 0 4px;
+}
+
 .slide-1 .about{
     display: flex;
     align-items: center;
